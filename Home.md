@@ -3,8 +3,8 @@
 # Description
 The PAWN memory access plugin allows to allocate and free memory from heap in PAWN.
 
-# Installation
-Check out the [installation](https://github.com/BigETI/pawn-memory/wiki/Installation) steps at https://github.com/BigETI/pawn-memory/wiki/Installation
-
-# Documentation
-Check out the code [documentation](https://github.com/BigETI/pawn-memory/wiki/Documentation) at https://github.com/BigETI/pawn-memory/wiki/Documentation
+# Index
+* [Installation](Installation)
+* [Functions](Functions)
+* [Enumerators](Enumerators)
+* [Definitions](Definitions)

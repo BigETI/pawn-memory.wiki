@@ -1,4 +1,5 @@
 * [Home](https://github.com/BigETI/pawn-memory/wiki)
+* [Installation](Installation)
 * [Functions](Functions)
 * [Enumerators](Enumerators)
 * [Definitions](Definitions)
