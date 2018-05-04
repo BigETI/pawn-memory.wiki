@@ -4,20 +4,7 @@
 The PAWN memory access plugin allows to allocate and free memory from heap in PAWN.
 
 # Installation
-## Using sampctl
-1. Get [sampctl](https://github.com/Southclaws/sampctl) from https://github.com/Southclaws/sampctl
-2. Install package using this command:
-```BASH
-sampctl package install BigETI/pawn-memory
-```
-3. Include library in your PAWN code
-```PAWN
-#include <memory>
-```
+Check out the [installation](https://github.com/BigETI/pawn-memory/wiki/Installation) steps at https://github.com/BigETI/pawn-memory/wiki/Installation
 
-## Manually
-1. Move or copy [the required files](https://github.com/BigETI/pawn-memory/releases) accordingly
-2. Include library in your PAWN code
-```PAWN
-#include <memory>
-```
+# Documentation
+Check out the code [documentation](https://github.com/BigETI/pawn-memory/wiki/Documentation) at https://github.com/BigETI/pawn-memory/wiki/Documentation
