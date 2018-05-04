@@ -4,4 +4,6 @@
 Use [MEM_get_last_result](Functions/MEM_get_last_result) to check why a function has failed.
 
 # Documentation
-Select any category you want from the sidebar.
+* [Functions](Functions)
+* [Enumerators](Enumerators)
+* [Definitions](Definitions)
